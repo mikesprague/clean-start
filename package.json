@@ -82,7 +82,7 @@
     "jsdom": "31.0.1",
     "oxfmt": "0.80.0",
     "oxlint": "1.95.0",
-    "postcss": "8.5.33",
+    "postcss": "8.5.34",
     "postcss-cli": "12.0.0",
     "postcss-preset-mantine": "1.18.0",
     "postcss-simple-vars": "7.0.1",
